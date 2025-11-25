@@ -1,0 +1,5 @@
+{
+  "name": "Agno Agent Architect",
+  "description": "A visual builder for AI Agents using the Memori framework. Drag and drop to orchestrate Agno agents and hot-swap SQLite memory contexts.",
+  "requestFramePermissions": []
+}
